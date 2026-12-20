@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_gencode_core;
 
 import std;
 
