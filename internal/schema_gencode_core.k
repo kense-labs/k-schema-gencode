@@ -18,7 +18,5 @@ fn cmp_str(a: const u8[:], b: const u8[:]) -> i64 {
         if a[i] < b[i] { return -1; }
         if a[i] > b[i] { return 1; }
     }
-    if a.len < b.len { return -1; }
-    if a.len > b.len { return 1; }
-    return 0;
+    return if a.len < b.len { -1 } else if a.len > b.len { 1 } else { 0 };
 }
