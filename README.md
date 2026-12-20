@@ -1,6 +1,6 @@
 # k-schema-gencode
 
-K0400 · 命名和导入规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0400 · 命名和导入规划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 代码生成导入与命名规划器，按字典序去重排序导入模块、自动拦截自导入循环与非法模块名，保证重复生成字节完全一致。
 
@@ -11,7 +11,7 @@ K0400 · 命名和导入规划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_gencode;`：
 
 ```sh
-k add kense-labs/k-schema-gencode --version "^0.1.0"
+k add kense-labs/k-schema-gencode --version "^0.1.1"
 k lock
 k audit
 ```
